@@ -1,7 +1,8 @@
-4 groupes
+4 groupes,
 3 projets
 
 • 1001 réferences :
+
 	plateforme web producteur / consommateur (autour de la bouffe)
 
 	Client :
@@ -16,6 +17,7 @@
 	○ gestion producteurs
 
 • SCOP (urscop / unscop) :
+
 	1 groupe de 4
 	Développer une application d'organisation des assemblées générales (AG)
 	(App Mobile + Desktop) (peut-être Angular)
@@ -33,6 +35,7 @@
 	+ customisation (logo, ...)
 
 • Fondespierre Begreen (Paysagiste)
+
 	1 groupe de 3
 	Une app que le user alimente une base de données (plantes)
 	(App Mobile)
