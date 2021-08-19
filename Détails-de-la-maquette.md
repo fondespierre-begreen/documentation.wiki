@@ -1,3 +1,8 @@
+## Font
+Quicksand
+
+Designed by [Andrew Paglinawan](https://fonts.google.com/?query=Andrew+Paglinawan)
+
 ## Codes couleurs : 
 * #5CB136 (boutons/bannières/titres)
 * #F5F3F4 (background)
