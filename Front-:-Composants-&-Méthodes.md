@@ -20,9 +20,21 @@
 
 ## Liste des méthodes
 
+### GET
+
 * getPlants
 * getPlantsId
 * getTests
 * getTestsId
 * getLearners
 * getLearnersId
+
+### POST
+
+* postPlant
+* postAnswersTest
+* postCreateTest
+
+### UPDATE
+
+* putTest
