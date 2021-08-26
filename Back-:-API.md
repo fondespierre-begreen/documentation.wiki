@@ -12,6 +12,10 @@ If mobile
 
 ???
 
+Les POST ont besoin de review et le MCD aussi (IdQuestion et Description dans Serie ?, pas de Description dans Question ?)
+
+???
+
 <table>
   <thead>
     <tr>
@@ -60,6 +64,24 @@ If mobile
       <td>GET</td>
       <td></td>
       <td>{ id: int, firstname: string, lastname: string }</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>/test</td>
+      <td>POST</td>
+      <td>{ description: string }</td>
+      <td>{ id: int }</td>
+    </tr>
+    <tr>
+      <td>/test/confirm</td>
+      <td>POST</td>
+      <td>[ { idSerie: int, idPlant: int, question: string, PlantField: string, choices: [ { idPlant: int,  } ] }, ... ]</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
