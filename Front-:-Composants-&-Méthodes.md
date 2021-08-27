@@ -2,21 +2,36 @@
 
 ## Liste des composants - Mobile + Desktop
 
-* PlantList
-* PlantDetail
-* TestList
-* TestDetail
+* plant/List
+* plant/Item
+* plant/Detail
+* (plant/modal)
+* plant/Personnal
+* plant/Public
+* serie/List
+* serie/Item
+* serie/Detail
+* serie/Review
 
 ## Liste des composants - Mobile
 
-* Login
-* Home
-* Navbar
+* misc/Login
+* misc/Home
+* misc/Navbar
+* parameter/Parameter
+* parameter/Account
+* parameter/Help
+* parameter/About
 
 ## Liste des composants - Desktop
 
-* TestCreate
-* SearchLearner
+* serie/TestCreate
+* learner/SearchLearner
+* tutor/Login
+* tutor/Sidebar
+* tutor/(serie/List)
+* tutor/SerieView
+* tutor/TestCreation
 
 ## Liste des méthodes
 
@@ -39,3 +54,13 @@
 ### UPDATE
 
 * putTest
+
+### DOSSIERS
+
+* components
+  * plant
+  * questionnaire
+  * learner
+  * tutor
+  * misc
+  * parameter
