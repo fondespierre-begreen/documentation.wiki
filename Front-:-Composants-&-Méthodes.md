@@ -3,13 +3,13 @@
 ## Liste des composants - Mobile + Desktop
 
 * plant/List
-* plant/Item
+  * plant/Item
 * plant/Detail
 * (plant/modal)
 * plant/Personnal
 * plant/Public
 * serie/List
-* serie/Item
+  * serie/Item
 * serie/Detail
 * serie/Review
 
@@ -19,19 +19,24 @@
 * misc/Home
 * misc/Navbar
 * parameter/Parameter
-* parameter/Account
-* parameter/Help
-* parameter/About
+  * parameter/Account
+  * parameter/Help
+  * parameter/About
 
 ## Liste des composants - Desktop
 
-* serie/TestCreate
 * learner/SearchLearner
 * tutor/Login
 * tutor/Sidebar
 * tutor/(serie/List)
 * tutor/SerieView
 * tutor/TestCreation
+* tutor/LeftColumn
+* tutor/RightColumn
+  * tutor/Image
+  * tutor/Question
+  * tutor/Choices
+  * tutor/Buttons
 
 ## Liste des méthodes
 
