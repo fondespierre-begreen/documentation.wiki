@@ -1,21 +1,5 @@
 [retour](https://github.com/fondespierre-begreen/documentation/wiki)
 
-???
-
-If desktop like "normal" rest api
-- getPlants [ { id: int, name: string, latin: string }, ... ]
-- getPlants/{id} { id: int, name: string, latin: string, description: string, picture: string }
-
-If mobile
-- getPlants [ { id: int, name: string, latin: string, description: string, picture: string }, ... ]
-- getPlants/{id} done on the front in JS
-
-???
-
-Les POST ont besoin de review et le MCD aussi (IdQuestion et Description dans Serie ?, pas de Description dans Question ?)
-
-???
-
 <table>
   <thead>
     <tr>
