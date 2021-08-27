@@ -16,7 +16,7 @@
 ## Liste des composants - Desktop
 
 * TestCreate
-* SearchALearner
+* SearchLearner
 
 ## Liste des méthodes
 
