@@ -28,6 +28,7 @@
 * getTestsId
 * getLearners
 * getLearnersId
+* getTestId
 
 ### POST
 
