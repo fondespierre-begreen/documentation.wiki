@@ -10,14 +10,14 @@
     <tr>
       <th>Path</th>
       <th>Method</th>
-      <th>Body</th>
-      <th>Response</th>
+      <th>Request Body</th>
+      <th>Response Body</th>
     </tr>
     <tr>
       <td>/plants</td>
       <td>GET</td>
       <td></td>
-      <td>[ { id: int, name: string, latin: string, description: string, picture: string }, ... ]</td>
+      <td>[ { id: int, name: string, latin: string }, ... ]</td>
     </tr>
     <tr>
       <td>/plants/{id}</td>
@@ -47,7 +47,7 @@
       <td>/learners/{id}</td>
       <td>GET</td>
       <td></td>
-      <td>{ id: int, firstname: string, lastname: string }</td>
+      <td>{ id: int, firstname: string, lastname: string, tests: [ { id: int, createdAt: string }, ... ], plants: [ { id: int, name: string, latin: string }, ... ] }</td>
     </tr>
     <tr>
       <td>/test</td>
@@ -62,7 +62,7 @@
       <td></td>
     </tr>
     <tr>
-      <td>/test/confirm</td>
+      <td>/test</td>
       <td>POST</td>
       <td>{ serie: { id: int, createdAt: string }, questions: [ { id: int, description: string, plantField: string, idSerie: int, idPlant: int, idChoice: int, choices: [ { id: int, description: string, idQuestion: int, idPlant: int }, ... ] }, ... ] }</td>
       <td></td>
