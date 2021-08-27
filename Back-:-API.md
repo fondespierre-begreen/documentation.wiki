@@ -66,21 +66,21 @@ Les POST ont besoin de review et le MCD aussi (IdQuestion et Description dans Se
       <td>{ id: int, firstname: string, lastname: string }</td>
     </tr>
     <tr>
+      <td>/test</td>
+      <td>GET</td>
       <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>{ lastIdSerie: int, lastIdQuestion: int, lastIdChoice: int }</td>
     </tr>
     <tr>
-      <td>/test</td>
-      <td>POST</td>
-      <td>{ description: string }</td>
-      <td>{ id: int }</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
     </tr>
     <tr>
       <td>/test/confirm</td>
       <td>POST</td>
-      <td>[ { idSerie: int, idPlant: int, question: string, PlantField: string, choices: [ { idPlant: int,  } ] }, ... ]</td>
+      <td>{ serie: { id: int, createdAt: string }, questions: [ { id: int, description: string, plantField: string, idSerie: int, idPlant: int, idChoice: int, choices: [ { id: int, description: string, idQuestion: int, idPlant: int }, ... ] }, ... ] }</td>
       <td></td>
     </tr>
   </tbody>
