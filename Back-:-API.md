@@ -26,16 +26,16 @@
       <td>{ id: int, name: string, latin: string, description: string, picture: string }</td>
     </tr>
     <tr>
-      <td>/tests</td>
+      <td>/series</td>
       <td>GET</td>
       <td></td>
-      <td>[ { id: int, question: string, field: string, choices: array }, ... ]</td>
+      <td>[ { id: int, createdAt: string, total: int }, ... ]</td>
     </tr>
     <tr>
-      <td>/tests/{id}</td>
+      <td>/series/{id}</td>
       <td>GET</td>
       <td></td>
-      <td>{ id: int, question: string, field: string, choices: array }</td>
+      <td>[ { id: int, idSerie: int, description: string, plantField: string, choices: array }, ... ]</td>
     </tr>
     <tr>
       <td>/learners</td>
