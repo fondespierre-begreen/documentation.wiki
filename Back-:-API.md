@@ -66,6 +66,10 @@
       <td>POST</td>
       <td>{ serie: { id: int, createdAt: string }, questions: [ { id: int, description: string, plantField: string, idSerie: int, idPlant: int, idChoice: int, choices: [ { id: int, description: string, idQuestion: int, idPlant: int }, ... ] }, ... ] }</td>
       <td></td>
+      <td>/plants</td>
+      <td>POST</td>
+      <td>{ name: string, latin: string, description: string, picture: string }</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
