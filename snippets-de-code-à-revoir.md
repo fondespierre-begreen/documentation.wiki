@@ -2,6 +2,8 @@
 
 * Home.tsx : slider n'affiche que l'image de la première carte à l'initialisation. Après changement de tab tout fonctionne !
 * SerieCreateTwo.tsx : Les radio btn du formulaire ne se réinitialise qu'une fois sur deux
+* PlantCreateCartd.tsx : Faire du CSS sur le form
+* PlantEditCartd.tsx : Pareil
 
 ### Résolu
 
