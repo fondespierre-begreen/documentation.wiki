@@ -1,10 +1,12 @@
 ### À revoir
 
-* PlantDetail.tsx : L37 ADD ... || path === "/visitor/public/:id") ...
-* App.tsx L45 CHANGE PATH FROM /visitor/plants/public/:id TO /visitor/public/:id
-* le back btn -> dans PlantDetail -> (IonBackButton envoi vers la bonne route mais le component ne s'affiche pas)
+* Home.tsx : slider n'affiche que l'image de la première carte à l'initialisation. Après changement de tab tout fonctionne !
+* SerieCreateTwo.tsx : Les radio btn du formulaire ne se réinitialise qu'une fois sur deux
 
 ### Résolu
 
 * search bar -> la recherche marche seulement à l'ajout d'une recherche
 * liste perso ne s'affiche plus à l'init
+* le back btn -> dans PlantDetail -> (IonBackButton envoi vers la bonne route mais le component ne s'affiche pas)
+* App.tsx L45 CHANGE PATH FROM /visitor/plants/public/:id TO /visitor/public/:id
+* PlantDetail.tsx : L37 ADD ... || path === "/visitor/public/:id") ...
