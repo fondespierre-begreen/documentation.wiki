@@ -4,6 +4,7 @@
 * SerieCreateTwo.tsx : Les radio btn du formulaire ne se réinitialise qu'une fois sur deux
 * PlantCreateCartd.tsx : Faire du CSS sur le form ET AJOUTER LA PHOTO (camera et gallery)
 * PlantEditCartd.tsx : Pareil
+* SerieReview.tsx : image object-position: center;
 
 ### Résolu
 
